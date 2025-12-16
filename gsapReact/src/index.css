@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: #fff;
+}
+body,
+html {
+  width: 100%;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.box,
+.box1 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(210, 105, 30);
+  border: 2px solid black;
+}
+.circle {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  border-radius: 100px;
+  background: linear-gradient(rgb(158, 84, 84), rgb(82, 82, 174));
+}
+main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}

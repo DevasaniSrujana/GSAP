@@ -1,0 +1,36 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 300vh;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+#page1,
+#page2,
+#page3 {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+}
+#move {
+  background-color: rgb(148, 237, 60);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.marque {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+  padding: 10px 20px;
+  flex-shrink: 0;
+  transform: translateX(-100%);
+}
+.marque i {
+  font-size: 40px;
+  font-weight: 800;
+}
